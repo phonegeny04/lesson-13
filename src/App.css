@@ -1,0 +1,92 @@
+body {
+  font-family: sans-serif;
+  background-color: #f0f2f5;
+  color: #333;
+  padding: 20px;
+}
+
+.task-section {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+h2 {
+  color: #0056b3;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background-color: #007bff;
+  color: white;
+  margin-top: 15px;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Стилі для лічильника */
+.counter-container p {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Стилі для зміни кольору */
+.color-changer-container {
+  padding: 50px 20px;
+  border-radius: 8px;
+  transition: background-color 0.5s ease;
+}
+
+/* Стилі для світлофора */
+.traffic-light-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.light {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 2px solid #333;
+  margin: 10px 0;
+}
+
+/* Стилі для TernaryButton */
+.ternary-button-container p {
+  margin-top: 15px;
+  font-size: 18px;
+}
+
+/* Стилі для DeletableList */
+.deletable-list-container ul {
+  list-style-type: none;
+  padding: 0;
+  text-align: left;
+}
+.deletable-list-container li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ecf0f1;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+.deletable-list-container li button {
+  margin: 0;
+  padding: 5px 10px;
+  background-color: #e74c3c;
+  font-size: 14px;
+}
